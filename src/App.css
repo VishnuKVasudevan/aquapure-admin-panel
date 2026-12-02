@@ -112,17 +112,29 @@ body {
   color: #123b52;
 }
 
+/* Dashboard section cards */
 .orders-section {
   background: white;
-  padding: 25px;
+  padding: 28px;
+  margin-bottom: 30px;
   border-radius: 12px;
-  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.04);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e3eaf0;
 }
 
+/* Make all section headings clearly visible */
 .orders-section h2 {
+  display: block;
+  font-size: 24px;
+  font-weight: 800;
+  color: #123b52;
+  padding-bottom: 15px;
   margin-bottom: 25px;
+  border-bottom: 3px solid #168b9b;
+  letter-spacing: 0.3px;
 }
 
+/* Tables */
 .table-container {
   width: 100%;
   overflow-x: auto;
@@ -143,8 +155,9 @@ td {
 
 th {
   background: #f7f9fc;
-  color: #667788;
+  color: #42566a;
   font-size: 14px;
+  font-weight: 700;
 }
 
 td {
@@ -189,5 +202,13 @@ td {
 
   .stats {
     grid-template-columns: 1fr;
+  }
+
+  .orders-section {
+    padding: 18px;
+  }
+
+  .orders-section h2 {
+    font-size: 21px;
   }
 }
